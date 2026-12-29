@@ -4,7 +4,7 @@
 overrides:
   handlebars: 4.7.10
 
-auditConfig:
-  ignoreGhsas:
+audit:
+  ignore:
     - GHSA-vfj7-8cjw-p6xm
     - GHSA-fc5q-39xc-vjpf
